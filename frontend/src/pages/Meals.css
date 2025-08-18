@@ -1,0 +1,105 @@
+.food-selection-area {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.food-selection-area h6 {
+  margin-bottom: 15px;
+  color: #198754;
+  font-weight: 600;
+}
+
+.food-card {
+  transition: all 0.3s ease;
+  border: 1px solid #dee2e6;
+  cursor: pointer;
+  height: 100%;
+}
+
+.food-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+  border-color: #198754;
+}
+
+.food-card.border-success {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+  border-color: #28a745;
+  border-width: 2px;
+}
+
+.selected-food-item {
+  transition: all 0.2s ease;
+  border-left: 3px solid #0d6efd;
+}
+
+.selected-food-item:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.selected-foods-container {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.selected-foods-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.selected-foods-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.selected-foods-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.selected-foods-container::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.food-card .card-img-top {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.food-card .card-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.food-card .badge {
+  font-size: 0.75rem;
+}
+
+/* Selected food items styling */
+.shadow-sm.mb-2 {
+  transition: all 0.2s ease;
+}
+
+.shadow-sm.mb-2:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Make the modal larger for better food selection experience */
+.modal-lg {
+  max-width: 900px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .food-card {
+    margin-bottom: 15px;
+  }
+  
+  .food-selection-area {
+    padding: 10px;
+  }
+}

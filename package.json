@@ -1,0 +1,45 @@
+{
+  "name": "fitstack",
+  "version": "1.0.0",
+  "description": "A comprehensive fitness tracking application built with React, Node.js, and MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "seed": "cd backend && node seedData.js",
+    "start": "cd backend && npm start",
+    "test": "cd backend && npm test && cd ../frontend && npm test",
+    "lint": "cd backend && npm run lint && cd ../frontend && npm run lint"
+  },
+  "keywords": [
+    "fitness",
+    "tracking",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express",
+    "bootstrap",
+    "chartjs"
+  ],
+  "author": "FitStack Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/fitstack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/fitstack/issues"
+  },
+  "homepage": "https://github.com/yourusername/fitstack#readme"
+} 
